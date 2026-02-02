@@ -1,0 +1,18 @@
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100dvh;
+  background:
+    radial-gradient(1200px 600px at -10% -10%, rgba(255, 195, 219, 0.42), transparent 60%),
+    radial-gradient(900px 520px at 110% 0%, rgba(153, 226, 255, 0.26), transparent 64%),
+    radial-gradient(900px 520px at 50% 120%, rgba(255, 226, 156, 0.24), transparent 66%),
+    linear-gradient(145deg, #fff8fb 0%, #fff6ef 46%, #f6fbff 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  width: 100%;
+}
